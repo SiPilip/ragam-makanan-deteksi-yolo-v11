@@ -1,0 +1,25 @@
+train: 'C:\Users\USER\Desktop\SKRIPSI\MODEL V1\data\train'
+val: 'C:\Users\USER\Desktop\SKRIPSI\MODEL V1\data\valid'
+test: 'C:\Users\USER\Desktop\SKRIPSI\MODEL V1\data\test'
+
+nc: 10
+names:
+  [
+    "indomie_goreng",
+    "nasi_putih",
+    "paha_ayam_goreng",
+    "pisang",
+    "sambal",
+    "tahu_goreng",
+    "telur_dadar",
+    "telur_rebus",
+    "tempe_goreng",
+    "tumis_kangkung",
+  ]
+
+roboflow:
+  workspace: food-pyfxo
+  project: food-indo
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/food-pyfxo/food-indo/dataset/4
